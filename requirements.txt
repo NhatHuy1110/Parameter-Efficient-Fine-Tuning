@@ -1,0 +1,14 @@
+transformers==4.44.0
+datasets==2.20.0
+evaluate
+scikit-learn
+matplotlib
+pandas
+numpy
+python-dotenv
+peft
+accelerate
+torch
+tqdm
+sentencepiece
+streamlit
